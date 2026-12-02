@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/31StringClassMyString` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppStringClassMyString`](https://github.com/YuZhangWang/CppStringClassMyString) |
-| 配套博客 | [String Class My String](https://yuzhang.wang/project-cpp-string-class-my-string/) |
+| 配套博客 | [String Class My String](https://yuzhang.wang/240-cpp-string-class-my-string/) |
 
 ## 目录结构
 
@@ -137,7 +137,7 @@ MyString::MyString()
 
 ## 相关文章
 
-- 博客文章：[String Class My String](https://yuzhang.wang/project-cpp-string-class-my-string/)
+- 博客文章：[String Class My String](https://yuzhang.wang/240-cpp-string-class-my-string/)
 - GitHub 仓库：[CppStringClassMyString](https://github.com/YuZhangWang/CppStringClassMyString)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
